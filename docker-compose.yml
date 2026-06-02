@@ -1,0 +1,13 @@
+services:
+  n_medical:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: n-medical-agent:latest
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    environment:
+      PYTHONUNBUFFERED: "1"
+    stdin_open: true
+    tty: true
