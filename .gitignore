@@ -1,0 +1,52 @@
+# Local Python/R environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.Rproj.user/
+
+# Raw course/source materials and generated large artifacts
+raw/*
+!raw/.gitkeep
+models/*
+!models/.gitkeep
+
+# ASR transcripts and segmented audio can contain course-derived transcripts
+outputs/asr/*
+!outputs/asr/.gitkeep
+
+# Large binary/data files anywhere
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.tar
+*.tar.gz
+*.zip
+*.gz
+*.RDS
+*.RData
+*.rda
+*.feather
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.tif
+*.so
+*.dll
+*.dylib
+
+# Runtime/output noise
+*.log
+.DS_Store
+Thumbs.db
+
+# Keep text-based agent outputs, templates, tools, and project memory tracked.
